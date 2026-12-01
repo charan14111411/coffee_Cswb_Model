@@ -46,3 +46,8 @@ testing_modelv1/
 testing_modelv1.zip
 Micro_latest/dataset/
 Micro_latest/micro_latest_dataset.zip
+Data_normal_cam/
+Data_normal_cam_v2/
+false_positives/
+charan_version/dataset/
+charan_version/cwsb_v3/
