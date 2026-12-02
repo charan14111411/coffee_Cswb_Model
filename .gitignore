@@ -58,3 +58,11 @@ camera_photos*/
 normal_v3/dataset/
 normal_v3/*.pdf
 normal_v4/cwsb_v4_release/cwsb_v4/*.pdf
+# Outer-layer detection data (photos and the annotation database are large)
+outerlayer_detection/images/
+outerlayer_detection/original_export/*.sqlite3
+annotations-*/
+outerlayer_detection/roboflow_upload/
+outerlayer_detection/labels/
+outerlayer_detection/cwsb_outer_det_v1/*.pt
+outerlayer_detection/cwsb_outer_det_v1/*.pdf

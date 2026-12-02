@@ -1,0 +1,394 @@
+image,label,camera_photo,session,status,in_normal_v4,boxes,Ridges,holes,symptoms,swellings,Stem breakage,egg
+000004.png,000004.txt,photo_20261130_115920_691556.jpg,1,reviewed,val,1,0,1,0,0,0,0
+000005.png,000005.txt,photo_20261130_115921_716845.jpg,1,reviewed,val,3,0,2,0,0,0,1
+000006.png,000006.txt,photo_20261130_115922_741563.jpg,1,reviewed,val,2,0,1,0,0,0,1
+000007.png,000007.txt,photo_20261130_115923_762163.jpg,1,reviewed,val,2,0,1,0,0,0,1
+000009.png,000009.txt,photo_20261130_115925_804956.jpg,1,no_target,val,0,0,0,0,0,0,0
+000010.png,000010.txt,photo_20261130_115926_827684.jpg,1,reviewed,val,2,0,1,0,0,0,1
+000011.png,000011.txt,photo_20261130_115927_850156.jpg,1,reviewed,val,1,0,0,0,0,0,1
+000012.png,000012.txt,photo_20261130_115928_874965.jpg,1,reviewed,val,1,0,0,0,0,0,1
+000020.png,000020.txt,photo_20261130_115937_079860.jpg,1,reviewed,val,1,0,1,0,0,0,0
+000021.png,000021.txt,photo_20261130_115938_109304.jpg,1,reviewed,val,3,0,3,0,0,0,0
+000022.png,000022.txt,photo_20261130_115939_140133.jpg,1,reviewed,val,3,0,3,0,0,0,0
+000026.png,000026.txt,photo_20261130_115943_260387.jpg,1,reviewed,val,1,0,1,0,0,0,0
+000027.png,000027.txt,photo_20261130_115944_289819.jpg,1,reviewed,val,3,3,0,0,0,0,0
+000028.png,000028.txt,photo_20261130_115945_328220.jpg,1,reviewed,val,4,3,0,0,0,0,1
+000029.png,000029.txt,photo_20261130_115946_355426.jpg,1,reviewed,val,3,2,0,0,0,0,1
+000030.png,000030.txt,photo_20261130_115947_381157.jpg,1,reviewed,val,3,3,0,0,0,0,0
+000031.png,000031.txt,photo_20261130_115948_406524.jpg,1,reviewed,val,3,3,0,0,0,0,0
+000032.png,000032.txt,photo_20261130_115949_433569.jpg,1,reviewed,val,4,4,0,0,0,0,0
+000033.png,000033.txt,photo_20261130_115950_470844.jpg,1,reviewed,val,4,2,1,0,0,0,1
+000035.png,000035.txt,photo_20261130_115952_518460.jpg,1,reviewed,val,4,3,0,0,0,0,1
+000036.png,000036.txt,photo_20261130_115953_541500.jpg,1,reviewed,val,2,1,1,0,0,0,0
+000037.png,000037.txt,photo_20261130_115954_564988.jpg,1,reviewed,val,4,3,0,0,0,0,1
+000038.png,000038.txt,photo_20261130_115955_591565.jpg,1,reviewed,val,3,2,0,0,0,0,1
+000039.png,000039.txt,photo_20261130_115956_612790.jpg,1,reviewed,val,4,3,0,0,0,0,1
+000040.png,000040.txt,photo_20261130_115957_627933.jpg,1,reviewed,val,2,0,0,0,0,0,2
+000041.png,000041.txt,photo_20261130_115958_643140.jpg,1,reviewed,val,2,0,0,0,0,0,2
+000042.png,000042.txt,photo_20261130_115959_658214.jpg,1,reviewed,val,3,1,0,0,0,0,2
+000043.png,000043.txt,photo_20261130_120000_671344.jpg,1,reviewed,val,2,0,0,0,0,0,2
+000045.png,000045.txt,photo_20261130_120002_702948.jpg,1,reviewed,no (left out as blurry),1,0,1,0,0,0,0
+000047.png,000047.txt,photo_20261130_120004_731730.jpg,1,reviewed,val,3,0,3,0,0,0,0
+000049.png,000049.txt,photo_20261130_120006_781243.jpg,1,reviewed,val,3,0,2,0,0,0,1
+000051.png,000051.txt,photo_20261130_120008_819188.jpg,1,reviewed,val,8,0,8,0,0,0,0
+000052.png,000052.txt,photo_20261130_120009_836876.jpg,1,reviewed,val,4,0,4,0,0,0,0
+000053.png,000053.txt,photo_20261130_120010_864206.jpg,1,reviewed,val,8,0,8,0,0,0,0
+000055.png,000055.txt,photo_20261130_120012_908152.jpg,1,reviewed,val,6,4,2,0,0,0,0
+000057.png,000057.txt,photo_20261130_120014_963680.jpg,1,reviewed,val,4,3,1,0,0,0,0
+000058.png,000058.txt,photo_20261130_120015_997631.jpg,1,reviewed,val,3,3,0,0,0,0,0
+000061.png,000061.txt,photo_20261130_120019_078499.jpg,1,reviewed,val,2,0,1,0,0,0,1
+000062.png,000062.txt,photo_20261130_120020_108755.jpg,1,reviewed,val,2,0,1,0,0,0,1
+000063.png,000063.txt,photo_20261130_120021_144689.jpg,1,reviewed,val,2,0,1,0,0,0,1
+000065.png,000065.txt,photo_20261130_120023_202172.jpg,1,reviewed,val,3,1,1,0,0,0,1
+000066.png,000066.txt,photo_20261130_120024_236774.jpg,1,reviewed,val,1,1,0,0,0,0,0
+000067.png,000067.txt,photo_20261130_120025_264744.jpg,1,reviewed,val,1,1,0,0,0,0,0
+000068.png,000068.txt,photo_20261130_120026_297740.jpg,1,reviewed,val,1,1,0,0,0,0,0
+000069.png,000069.txt,photo_20261130_120027_325834.jpg,1,reviewed,val,1,1,0,0,0,0,0
+000070.png,000070.txt,photo_20261130_120028_354249.jpg,1,reviewed,val,1,1,0,0,0,0,0
+000071.png,000071.txt,photo_20261130_120029_383935.jpg,1,reviewed,val,1,1,0,0,0,0,0
+000072.png,000072.txt,photo_20261130_120030_412828.jpg,1,reviewed,val,1,1,0,0,0,0,0
+000073.png,000073.txt,photo_20261130_120031_442687.jpg,1,reviewed,val,1,1,0,0,0,0,0
+000074.png,000074.txt,photo_20261130_120032_473757.jpg,1,reviewed,val,1,1,0,0,0,0,0
+000076.png,000076.txt,photo_20261130_120034_524132.jpg,1,reviewed,val,2,0,0,0,0,0,2
+000077.png,000077.txt,photo_20261130_120035_550618.jpg,1,reviewed,val,5,0,0,0,0,0,5
+000078.png,000078.txt,photo_20261130_120036_578396.jpg,1,reviewed,val,6,0,0,0,0,0,6
+000081.png,000081.txt,photo_20261130_120039_662163.jpg,1,reviewed,val,2,0,2,0,0,0,0
+000088.png,000088.txt,photo_20261130_120046_846465.jpg,1,reviewed,val,3,0,0,0,0,0,3
+000089.png,000089.txt,photo_20261130_120047_867370.jpg,1,reviewed,val,3,0,0,0,0,0,3
+000091.png,000091.txt,photo_20261130_120049_901920.jpg,1,reviewed,val,6,0,4,0,0,0,2
+000093.png,000093.txt,photo_20261130_120051_941638.jpg,1,reviewed,val,7,0,6,0,0,0,1
+000094.png,000094.txt,photo_20261130_120052_967395.jpg,1,reviewed,val,3,0,3,0,0,0,0
+000096.png,000096.txt,photo_20261130_120055_008094.jpg,1,reviewed,val,4,0,4,0,0,0,0
+000097.png,000097.txt,photo_20261130_120056_033745.jpg,1,reviewed,val,3,0,3,0,0,0,0
+000098.png,000098.txt,photo_20261130_120057_065991.jpg,1,reviewed,val,1,0,0,1,0,0,0
+000099.png,000099.txt,photo_20261130_120058_099262.jpg,1,reviewed,val,3,0,0,3,0,0,0
+000100.png,000100.txt,photo_20261130_120059_125446.jpg,1,reviewed,val,2,0,2,0,0,0,0
+000101.png,000101.txt,photo_20261130_120100_150880.jpg,1,reviewed,val,2,0,2,0,0,0,0
+000102.png,000102.txt,photo_20261130_120101_175449.jpg,1,reviewed,val,11,0,2,0,0,0,9
+000103.png,000103.txt,photo_20261130_120102_214518.jpg,1,reviewed,val,5,0,3,0,0,0,2
+000105.png,000105.txt,photo_20261130_120104_265635.jpg,1,reviewed,val,5,0,5,0,0,0,0
+000106.png,000106.txt,photo_20261130_120105_287696.jpg,1,reviewed,val,4,0,4,0,0,0,0
+000107.png,000107.txt,photo_20261130_120106_308994.jpg,1,reviewed,val,1,0,1,0,0,0,0
+000108.png,000108.txt,photo_20261130_120107_337286.jpg,1,reviewed,val,6,0,5,0,0,0,1
+000109.png,000109.txt,photo_20261130_120108_363134.jpg,1,reviewed,val,5,0,4,0,0,0,1
+000110.png,000110.txt,photo_20261130_120109_383059.jpg,1,reviewed,val,5,0,3,0,0,0,2
+000116.png,000116.txt,photo_20261130_120115_506119.jpg,1,reviewed,val,1,0,0,0,0,0,1
+000117.png,000117.txt,photo_20261130_120116_524264.jpg,1,reviewed,val,3,1,1,0,0,0,1
+000122.png,000122.txt,photo_20261130_120900_993473.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000123.png,000123.txt,photo_20261130_120902_027834.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000124.png,000124.txt,photo_20261130_120903_061699.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000125.png,000125.txt,photo_20261130_120904_099452.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000126.png,000126.txt,photo_20261130_120905_127999.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000128.png,000128.txt,photo_20261130_120907_182403.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000129.png,000129.txt,photo_20261130_120908_211909.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000133.png,000133.txt,photo_20261130_120912_313057.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000134.png,000134.txt,photo_20261130_120913_337373.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000135.png,000135.txt,photo_20261130_120914_367315.jpg,2,reviewed,train,2,0,0,0,0,0,2
+000136.png,000136.txt,photo_20261130_120915_395261.jpg,2,reviewed,train,2,0,0,0,0,0,2
+000137.png,000137.txt,photo_20261130_120916_424344.jpg,2,reviewed,train,2,0,0,0,0,0,2
+000138.png,000138.txt,photo_20261130_120917_447884.jpg,2,reviewed,train,2,0,1,0,0,0,1
+000148.png,000148.txt,photo_20261130_120927_678490.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000149.png,000149.txt,photo_20261130_120928_703674.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000150.png,000150.txt,photo_20261130_120929_732645.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000151.png,000151.txt,photo_20261130_120930_750491.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000152.png,000152.txt,photo_20261130_120931_776722.jpg,2,reviewed,no (left out as blurry),1,1,0,0,0,0,0
+000153.png,000153.txt,photo_20261130_120932_800778.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000154.png,000154.txt,photo_20261130_120933_831352.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000155.png,000155.txt,photo_20261130_120934_851665.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000156.png,000156.txt,photo_20261130_120935_875564.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000157.png,000157.txt,photo_20261130_120936_898496.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000158.png,000158.txt,photo_20261130_120937_923268.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000159.png,000159.txt,photo_20261130_120938_953795.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000160.png,000160.txt,photo_20261130_120939_983914.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000162.png,000162.txt,photo_20261130_120942_033065.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000168.png,000168.txt,photo_20261130_120948_186249.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000171.png,000171.txt,photo_20261130_120951_264723.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000172.png,000172.txt,photo_20261130_120952_286261.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000173.png,000173.txt,photo_20261130_120953_307368.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000174.png,000174.txt,photo_20261130_120954_340559.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000175.png,000175.txt,photo_20261130_120955_362528.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000176.png,000176.txt,photo_20261130_120956_386139.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000179.png,000179.txt,photo_20261130_120959_447849.jpg,2,reviewed,train,3,0,0,0,0,0,3
+000180.png,000180.txt,photo_20261130_121000_465055.jpg,2,reviewed,train,3,0,0,0,0,0,3
+000182.png,000182.txt,photo_20261130_121002_509237.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000183.png,000183.txt,photo_20261130_121003_542662.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000187.png,000187.txt,photo_20261130_121007_658108.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000188.png,000188.txt,photo_20261130_121008_689436.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000189.png,000189.txt,photo_20261130_121009_729166.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000192.png,000192.txt,photo_20261130_121012_819480.jpg,2,reviewed,train,5,0,0,0,0,0,5
+000193.png,000193.txt,photo_20261130_121013_848205.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000194.png,000194.txt,photo_20261130_121014_879160.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000198.png,000198.txt,photo_20261130_121018_999819.jpg,2,reviewed,train,4,0,0,0,0,0,4
+000203.png,000203.txt,photo_20261130_121024_168786.jpg,2,reviewed,train,4,0,1,3,0,0,0
+000204.png,000204.txt,photo_20261130_121025_201844.jpg,2,reviewed,train,3,0,0,3,0,0,0
+000205.png,000205.txt,photo_20261130_121026_245296.jpg,2,reviewed,train,3,0,0,3,0,0,0
+000206.png,000206.txt,photo_20261130_121027_277157.jpg,2,reviewed,train,4,0,0,4,0,0,0
+000207.png,000207.txt,photo_20261130_121028_313400.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000208.png,000208.txt,photo_20261130_121029_346956.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000209.png,000209.txt,photo_20261130_121030_379244.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000210.png,000210.txt,photo_20261130_121031_413026.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000211.png,000211.txt,photo_20261130_121032_444305.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000212.png,000212.txt,photo_20261130_121033_477095.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000213.png,000213.txt,photo_20261130_121034_513727.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000214.png,000214.txt,photo_20261130_121035_549130.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000215.png,000215.txt,photo_20261130_121036_583051.jpg,2,reviewed,train,3,0,3,0,0,0,0
+000220.png,000220.txt,photo_20261130_121041_717363.jpg,2,reviewed,train,1,0,1,0,0,0,0
+000235.png,000235.txt,photo_20261130_121057_086277.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000248.png,000248.txt,photo_20261130_121110_365348.jpg,2,reviewed,train,6,0,2,0,0,0,4
+000249.png,000249.txt,photo_20261130_121111_388601.jpg,2,reviewed,no (left out as blurry),1,0,0,0,0,0,1
+000250.png,000250.txt,photo_20261130_121112_428844.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000251.png,000251.txt,photo_20261130_121113_455201.jpg,2,reviewed,train,2,0,0,0,0,0,2
+000257.png,000257.txt,photo_20261130_121119_625723.jpg,2,reviewed,train,2,0,1,0,0,0,1
+000258.png,000258.txt,photo_20261130_121120_643380.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000259.png,000259.txt,photo_20261130_121121_661946.jpg,2,reviewed,train,2,0,0,0,0,0,2
+000273.png,000273.txt,photo_20261130_121135_935133.jpg,2,reviewed,no (left out as blurry),1,0,0,0,0,0,1
+000297.png,000297.txt,photo_20261130_121200_362880.jpg,2,reviewed,train,1,0,1,0,0,0,0
+000309.png,000309.txt,photo_20261130_121212_582318.jpg,2,reviewed,no (left out as blurry),2,0,1,0,0,0,1
+000316.png,000316.txt,photo_20261130_121219_751296.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000355.png,000355.txt,photo_20261130_121259_805418.jpg,2,reviewed,train,2,0,0,0,0,0,2
+000357.png,000357.txt,photo_20261130_121301_854932.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000358.png,000358.txt,photo_20261130_121302_882545.jpg,2,reviewed,train,2,0,0,0,0,0,2
+000362.png,000362.txt,photo_20261130_121307_017718.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000363.png,000363.txt,photo_20261130_121308_042408.jpg,2,reviewed,train,2,1,0,0,0,0,1
+000364.png,000364.txt,photo_20261130_121309_072261.jpg,2,reviewed,train,3,1,2,0,0,0,0
+000365.png,000365.txt,photo_20261130_121310_104654.jpg,2,reviewed,train,3,1,2,0,0,0,0
+000366.png,000366.txt,photo_20261130_121311_131663.jpg,2,reviewed,train,3,1,2,0,0,0,0
+000367.png,000367.txt,photo_20261130_121312_163605.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000377.png,000377.txt,photo_20261130_121322_406453.jpg,2,reviewed,train,2,0,2,0,0,0,0
+000381.png,000381.txt,photo_20261130_121326_546824.jpg,2,reviewed,train,2,0,2,0,0,0,0
+000382.png,000382.txt,photo_20261130_121327_572662.jpg,2,reviewed,train,6,0,6,0,0,0,0
+000383.png,000383.txt,photo_20261130_121328_603821.jpg,2,reviewed,train,6,0,6,0,0,0,0
+000385.png,000385.txt,photo_20261130_121330_666438.jpg,2,reviewed,train,4,0,4,0,0,0,0
+000386.png,000386.txt,photo_20261130_121331_700152.jpg,2,reviewed,train,1,0,1,0,0,0,0
+000387.png,000387.txt,photo_20261130_121332_730990.jpg,2,reviewed,train,3,0,3,0,0,0,0
+000388.png,000388.txt,photo_20261130_121333_762414.jpg,2,reviewed,train,3,0,3,0,0,0,0
+000389.png,000389.txt,photo_20261130_121334_793034.jpg,2,reviewed,train,4,0,4,0,0,0,0
+000390.png,000390.txt,photo_20261130_121335_829253.jpg,2,reviewed,train,4,0,4,0,0,0,0
+000391.png,000391.txt,photo_20261130_121336_860530.jpg,2,reviewed,train,4,0,4,0,0,0,0
+000392.png,000392.txt,photo_20261130_121337_892355.jpg,2,reviewed,train,8,0,8,0,0,0,0
+000393.png,000393.txt,photo_20261130_121338_921447.jpg,2,reviewed,train,4,0,0,0,0,0,4
+000394.png,000394.txt,photo_20261130_121339_958956.jpg,2,reviewed,train,7,0,5,0,0,0,2
+000395.png,000395.txt,photo_20261130_121341_002701.jpg,2,reviewed,train,9,0,7,0,0,0,2
+000398.png,000398.txt,photo_20261130_121344_099537.jpg,2,reviewed,train,2,0,2,0,0,0,0
+000399.png,000399.txt,photo_20261130_121345_133414.jpg,2,reviewed,train,3,0,0,0,0,0,3
+000400.png,000400.txt,photo_20261130_121346_167626.jpg,2,reviewed,train,2,0,2,0,0,0,0
+000414.png,000414.txt,photo_20261130_121400_588339.jpg,2,reviewed,no (left out as blurry),1,1,0,0,0,0,0
+000415.png,000415.txt,photo_20261130_121401_603333.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000417.png,000417.txt,photo_20261130_121403_659566.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000418.png,000418.txt,photo_20261130_121404_689749.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000419.png,000419.txt,photo_20261130_121405_715387.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000421.png,000421.txt,photo_20261130_121407_747130.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000422.png,000422.txt,photo_20261130_121408_771105.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000424.png,000424.txt,photo_20261130_121410_839780.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000425.png,000425.txt,photo_20261130_121411_870970.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000427.png,000427.txt,photo_20261130_121413_923010.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000428.png,000428.txt,photo_20261130_121414_952294.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000429.png,000429.txt,photo_20261130_121415_990472.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000430.png,000430.txt,photo_20261130_121417_019969.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000431.png,000431.txt,photo_20261130_121418_050216.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000432.png,000432.txt,photo_20261130_121419_077465.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000433.png,000433.txt,photo_20261130_121420_108564.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000434.png,000434.txt,photo_20261130_121421_139199.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000435.png,000435.txt,photo_20261130_121422_181989.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000437.png,000437.txt,photo_20261130_121424_239972.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000438.png,000438.txt,photo_20261130_121425_269621.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000439.png,000439.txt,photo_20261130_121426_309933.jpg,2,reviewed,train,1,1,0,0,0,0,0
+000442.png,000442.txt,photo_20261130_121429_373916.jpg,2,reviewed,train,2,0,1,0,0,0,1
+000444.png,000444.txt,photo_20261130_121431_410681.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000445.png,000445.txt,photo_20261130_121432_430923.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000446.png,000446.txt,photo_20261130_121433_460679.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000447.png,000447.txt,photo_20261130_121434_479022.jpg,2,reviewed,train,1,0,0,1,0,0,0
+000458.png,000458.txt,photo_20261130_121445_767351.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000459.png,000459.txt,photo_20261130_121446_803980.jpg,2,reviewed,train,1,0,0,0,0,0,1
+000460.png,000460.txt,photo_20261130_121447_843365.jpg,2,reviewed,train,2,0,0,0,0,0,2
+000462.png,000462.txt,photo_20261130_121449_899396.jpg,2,reviewed,no (left out as blurry),1,1,0,0,0,0,0
+000468.png,000468.txt,photo_20261130_121456_048827.jpg,2,reviewed,train,1,0,1,0,0,0,0
+000469.png,000469.txt,photo_20261130_121457_070342.jpg,2,reviewed,train,3,0,3,0,0,0,0
+000470.png,000470.txt,photo_20261130_121458_095523.jpg,2,reviewed,train,3,0,3,0,0,0,0
+000471.png,000471.txt,photo_20261130_121459_113637.jpg,2,reviewed,train,1,0,1,0,0,0,0
+000472.png,000472.txt,photo_20261130_121500_132222.jpg,2,reviewed,train,1,0,1,0,0,0,0
+000473.png,000473.txt,photo_20261130_121501_151658.jpg,2,reviewed,train,1,0,1,0,0,0,0
+000481.png,000481.txt,photo_20261130_121708_914666.jpg,3,reviewed,test,1,0,1,0,0,0,0
+000482.png,000482.txt,photo_20261130_121709_939410.jpg,3,reviewed,test,1,0,1,0,0,0,0
+000483.png,000483.txt,photo_20261130_121710_962354.jpg,3,reviewed,test,1,0,1,0,0,0,0
+000484.png,000484.txt,photo_20261130_121711_994316.jpg,3,reviewed,test,1,0,1,0,0,0,0
+000510.png,000510.txt,photo_20261130_121738_562041.jpg,3,reviewed,no (left out as blurry),3,0,0,0,3,0,0
+000511.png,000511.txt,photo_20261130_121739_573199.jpg,3,reviewed,no (left out as blurry),2,0,0,0,2,0,0
+000512.png,000512.txt,photo_20261130_121740_586629.jpg,3,reviewed,test,2,0,0,0,2,0,0
+000513.png,000513.txt,photo_20261130_121741_605590.jpg,3,reviewed,test,2,0,0,0,2,0,0
+000514.png,000514.txt,photo_20261130_121742_622326.jpg,3,reviewed,no (left out as blurry),2,0,0,0,2,0,0
+000515.png,000515.txt,photo_20261130_121743_642127.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000516.png,000516.txt,photo_20261130_121744_656891.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000522.png,000522.txt,photo_20261130_121750_759113.jpg,3,reviewed,no (left out as blurry),2,0,0,0,2,0,0
+000523.png,000523.txt,photo_20261130_121751_773221.jpg,3,reviewed,no (left out as blurry),2,0,0,0,2,0,0
+000524.png,000524.txt,photo_20261130_121752_785664.jpg,3,reviewed,no (left out as blurry),2,0,0,0,2,0,0
+000525.png,000525.txt,photo_20261130_121753_803900.jpg,3,reviewed,no (left out as blurry),2,0,0,0,2,0,0
+000526.png,000526.txt,photo_20261130_121754_832036.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000527.png,000527.txt,photo_20261130_121755_847338.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000528.png,000528.txt,photo_20261130_121756_866460.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000529.png,000529.txt,photo_20261130_121757_883102.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000535.png,000535.txt,photo_20261130_121803_977648.jpg,3,reviewed,no (left out as blurry),1,0,1,0,0,0,0
+000538.png,000538.txt,photo_20261130_121807_026508.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000539.png,000539.txt,photo_20261130_121808_052738.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000540.png,000540.txt,photo_20261130_121809_070558.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000542.png,000542.txt,photo_20261130_121811_099797.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000543.png,000543.txt,photo_20261130_121812_119835.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000544.png,000544.txt,photo_20261130_121813_143217.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000545.png,000545.txt,photo_20261130_121814_150360.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000551.png,000551.txt,photo_20261130_121820_242894.jpg,3,reviewed,test,2,0,0,0,2,0,0
+000552.png,000552.txt,photo_20261130_121821_266575.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000553.png,000553.txt,photo_20261130_121822_285828.jpg,3,reviewed,test,2,0,0,0,2,0,0
+000554.png,000554.txt,photo_20261130_121823_299889.jpg,3,reviewed,test,2,0,0,0,2,0,0
+000556.png,000556.txt,photo_20261130_121825_328555.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000557.png,000557.txt,photo_20261130_121826_341232.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000558.png,000558.txt,photo_20261130_121827_357114.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000559.png,000559.txt,photo_20261130_121828_369424.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000560.png,000560.txt,photo_20261130_121829_386989.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000561.png,000561.txt,photo_20261130_121830_402387.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000562.png,000562.txt,photo_20261130_121831_414617.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000563.png,000563.txt,photo_20261130_121832_466202.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000564.png,000564.txt,photo_20261130_121833_479889.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000565.png,000565.txt,photo_20261130_121834_501258.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000566.png,000566.txt,photo_20261130_121835_515519.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000567.png,000567.txt,photo_20261130_121836_537169.jpg,3,reviewed,no (left out as blurry),1,0,0,0,0,0,1
+000568.png,000568.txt,photo_20261130_121837_554800.jpg,3,reviewed,no (left out as blurry),3,0,0,0,1,0,2
+000569.png,000569.txt,photo_20261130_121838_575338.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000570.png,000570.txt,photo_20261130_121839_592241.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000572.png,000572.txt,photo_20261130_121841_622669.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000573.png,000573.txt,photo_20261130_121842_637577.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000579.png,000579.txt,photo_20261130_121848_758605.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000580.png,000580.txt,photo_20261130_121849_780204.jpg,3,reviewed,test,2,0,0,0,2,0,0
+000581.png,000581.txt,photo_20261130_121850_791151.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000583.png,000583.txt,photo_20261130_121852_813198.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000584.png,000584.txt,photo_20261130_121853_822897.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000585.png,000585.txt,photo_20261130_121854_843738.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000586.png,000586.txt,photo_20261130_121855_854504.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000587.png,000587.txt,photo_20261130_121856_864108.jpg,3,reviewed,no (left out as blurry),3,0,0,0,3,0,0
+000590.png,000590.txt,photo_20261130_121859_898765.jpg,3,reviewed,no (left out as blurry),3,0,0,0,3,0,0
+000591.png,000591.txt,photo_20261130_121900_910395.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000597.png,000597.txt,photo_20261130_121906_985940.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000599.png,000599.txt,photo_20261130_121909_018482.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000600.png,000600.txt,photo_20261130_121910_037407.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000601.png,000601.txt,photo_20261130_121911_054185.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000602.png,000602.txt,photo_20261130_121912_072821.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000603.png,000603.txt,photo_20261130_121913_086140.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000604.png,000604.txt,photo_20261130_121914_100129.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000605.png,000605.txt,photo_20261130_121915_122104.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000606.png,000606.txt,photo_20261130_121916_133974.jpg,3,reviewed,no (left out as blurry),1,0,1,0,0,0,0
+000607.png,000607.txt,photo_20261130_121917_151397.jpg,3,reviewed,test,1,0,1,0,0,0,0
+000608.png,000608.txt,photo_20261130_121918_168314.jpg,3,reviewed,test,1,0,1,0,0,0,0
+000609.png,000609.txt,photo_20261130_121919_189632.jpg,3,reviewed,test,1,0,1,0,0,0,0
+000610.png,000610.txt,photo_20261130_121920_209900.jpg,3,reviewed,test,2,0,2,0,0,0,0
+000611.png,000611.txt,photo_20261130_121921_228685.jpg,3,reviewed,test,2,0,2,0,0,0,0
+000612.png,000612.txt,photo_20261130_121922_248245.jpg,3,reviewed,test,3,0,2,0,0,0,1
+000613.png,000613.txt,photo_20261130_121923_269584.jpg,3,reviewed,test,3,0,2,0,0,0,1
+000614.png,000614.txt,photo_20261130_121924_295452.jpg,3,reviewed,test,3,0,3,0,0,0,0
+000617.png,000617.txt,photo_20261130_121927_351809.jpg,3,reviewed,no (left out as blurry),1,0,1,0,0,0,0
+000618.png,000618.txt,photo_20261130_121928_379767.jpg,3,reviewed,test,1,0,1,0,0,0,0
+000619.png,000619.txt,photo_20261130_121929_410948.jpg,3,reviewed,test,2,0,2,0,0,0,0
+000620.png,000620.txt,photo_20261130_121930_440408.jpg,3,reviewed,test,2,0,2,0,0,0,0
+000621.png,000621.txt,photo_20261130_121931_466519.jpg,3,reviewed,test,2,0,2,0,0,0,0
+000622.png,000622.txt,photo_20261130_121932_488829.jpg,3,reviewed,test,2,0,2,0,0,0,0
+000623.png,000623.txt,photo_20261130_121933_510919.jpg,3,reviewed,test,1,0,1,0,0,0,0
+000625.png,000625.txt,photo_20261130_121935_555115.jpg,3,reviewed,test,2,0,2,0,0,0,0
+000626.png,000626.txt,photo_20261130_121936_572778.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000627.png,000627.txt,photo_20261130_121937_586001.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000631.png,000631.txt,photo_20261130_121941_668639.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000632.png,000632.txt,photo_20261130_121942_692187.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000633.png,000633.txt,photo_20261130_121943_709929.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000634.png,000634.txt,photo_20261130_121944_730762.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000635.png,000635.txt,photo_20261130_121945_757448.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000636.png,000636.txt,photo_20261130_121946_772927.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000637.png,000637.txt,photo_20261130_121947_788903.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000638.png,000638.txt,photo_20261130_121948_802998.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000639.png,000639.txt,photo_20261130_121949_824351.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000640.png,000640.txt,photo_20261130_121950_843160.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000641.png,000641.txt,photo_20261130_121951_859345.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000642.png,000642.txt,photo_20261130_121952_874535.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000643.png,000643.txt,photo_20261130_121953_890182.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000644.png,000644.txt,photo_20261130_121954_903769.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000645.png,000645.txt,photo_20261130_121955_925188.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000646.png,000646.txt,photo_20261130_121956_933892.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000647.png,000647.txt,photo_20261130_121957_953115.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000648.png,000648.txt,photo_20261130_121958_966197.jpg,3,reviewed,no (left out as blurry),1,0,1,0,0,0,0
+000649.png,000649.txt,photo_20261130_121959_975543.jpg,3,reviewed,no (left out as blurry),1,1,0,0,0,0,0
+000650.png,000650.txt,photo_20261130_122000_988822.jpg,3,reviewed,no (left out as blurry),1,1,0,0,0,0,0
+000661.png,000661.txt,photo_20261130_122012_118009.jpg,3,reviewed,no (left out as blurry),3,0,1,0,2,0,0
+000662.png,000662.txt,photo_20261130_122013_126367.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000663.png,000663.txt,photo_20261130_122014_135652.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000667.png,000667.txt,photo_20261130_122018_191721.jpg,3,reviewed,no (left out as blurry),5,0,5,0,0,0,0
+000672.png,000672.txt,photo_20261130_122023_295381.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000673.png,000673.txt,photo_20261130_122024_322179.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000674.png,000674.txt,photo_20261130_122025_356560.jpg,3,reviewed,test,1,0,0,0,0,0,1
+000675.png,000675.txt,photo_20261130_122026_396049.jpg,3,reviewed,test,1,0,0,0,0,0,1
+000676.png,000676.txt,photo_20261130_122027_417450.jpg,3,reviewed,test,1,0,0,0,0,0,1
+000677.png,000677.txt,photo_20261130_122028_437662.jpg,3,reviewed,test,2,0,0,0,0,0,2
+000678.png,000678.txt,photo_20261130_122029_460861.jpg,3,reviewed,test,1,0,0,0,0,0,1
+000679.png,000679.txt,photo_20261130_122030_486879.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000680.png,000680.txt,photo_20261130_122031_523318.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000683.png,000683.txt,photo_20261130_122034_594485.jpg,3,reviewed,test,4,0,1,0,0,0,3
+000684.png,000684.txt,photo_20261130_122035_622883.jpg,3,reviewed,test,4,0,1,0,0,0,3
+000685.png,000685.txt,photo_20261130_122036_651582.jpg,3,reviewed,test,8,0,4,0,0,0,4
+000688.png,000688.txt,photo_20261130_122039_719474.jpg,3,reviewed,no (left out as blurry),3,0,1,0,0,0,2
+000689.png,000689.txt,photo_20261130_122040_743174.jpg,3,reviewed,test,4,0,1,0,0,0,3
+000690.png,000690.txt,photo_20261130_122041_766801.jpg,3,reviewed,test,5,0,2,0,0,0,3
+000691.png,000691.txt,photo_20261130_122042_791001.jpg,3,reviewed,test,6,0,2,0,0,0,4
+000712.png,000712.txt,photo_20261130_122104_189424.jpg,3,reviewed,test,2,0,0,2,0,0,0
+000713.png,000713.txt,photo_20261130_122105_206523.jpg,3,reviewed,test,2,0,0,2,0,0,0
+000714.png,000714.txt,photo_20261130_122106_225364.jpg,3,reviewed,test,2,0,0,2,0,0,0
+000715.png,000715.txt,photo_20261130_122107_244137.jpg,3,reviewed,test,2,0,0,2,0,0,0
+000716.png,000716.txt,photo_20261130_122108_263144.jpg,3,reviewed,test,2,0,0,2,0,0,0
+000717.png,000717.txt,photo_20261130_122109_275825.jpg,3,reviewed,no (left out as blurry),2,0,0,2,0,0,0
+000718.png,000718.txt,photo_20261130_122110_290087.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000719.png,000719.txt,photo_20261130_122111_304601.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000720.png,000720.txt,photo_20261130_122112_327373.jpg,3,reviewed,no (left out as blurry),1,0,0,1,0,0,0
+000721.png,000721.txt,photo_20261130_122113_341597.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000722.png,000722.txt,photo_20261130_122114_355780.jpg,3,reviewed,no (left out as blurry),4,0,3,1,0,0,0
+000723.png,000723.txt,photo_20261130_122115_372587.jpg,3,reviewed,test,2,1,0,1,0,0,0
+000724.png,000724.txt,photo_20261130_122116_389031.jpg,3,reviewed,test,1,1,0,0,0,0,0
+000725.png,000725.txt,photo_20261130_122117_405695.jpg,3,reviewed,test,1,1,0,0,0,0,0
+000726.png,000726.txt,photo_20261130_122118_426701.jpg,3,reviewed,test,1,1,0,0,0,0,0
+000727.png,000727.txt,photo_20261130_122119_446657.jpg,3,reviewed,test,1,0,0,0,1,0,0
+000728.png,000728.txt,photo_20261130_122120_461776.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000730.png,000730.txt,photo_20261130_122122_490910.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000736.png,000736.txt,photo_20261130_122128_598882.jpg,3,reviewed,no (left out as blurry),2,0,1,0,0,0,1
+000739.png,000739.txt,photo_20261130_122131_662266.jpg,3,reviewed,test,3,0,0,0,0,0,3
+000748.png,000748.txt,photo_20261130_122140_858121.jpg,3,reviewed,test,6,0,0,0,0,0,6
+000749.png,000749.txt,photo_20261130_122141_882828.jpg,3,reviewed,test,5,0,0,0,0,0,5
+000750.png,000750.txt,photo_20261130_122142_905789.jpg,3,reviewed,test,3,0,0,0,0,0,3
+000757.png,000757.txt,photo_20261130_122150_004458.jpg,3,reviewed,no (left out as blurry),1,0,0,0,1,0,0
+000759.png,000759.txt,photo_20261130_122152_050160.jpg,3,reviewed,test,8,0,6,2,0,0,0
+000760.png,000760.txt,photo_20261130_122153_075047.jpg,3,reviewed,test,3,0,3,0,0,0,0
+000761.png,000761.txt,photo_20261130_122154_121615.jpg,3,reviewed,test,2,0,1,1,0,0,0
+000762.png,000762.txt,photo_20261130_122155_144108.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000766.png,000766.txt,photo_20261130_122159_255664.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000767.png,000767.txt,photo_20261130_122200_277954.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000768.png,000768.txt,photo_20261130_122201_302176.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000769.png,000769.txt,photo_20261130_122202_326012.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000770.png,000770.txt,photo_20261130_122203_349669.jpg,3,reviewed,test,6,1,5,0,0,0,0
+000771.png,000771.txt,photo_20261130_122204_375741.jpg,3,reviewed,test,6,1,3,0,0,0,2
+000772.png,000772.txt,photo_20261130_122205_397799.jpg,3,reviewed,test,9,0,4,0,0,0,5
+000773.png,000773.txt,photo_20261130_122206_417328.jpg,3,reviewed,test,4,0,0,0,0,0,4
+000774.png,000774.txt,photo_20261130_122207_435748.jpg,3,reviewed,test,1,0,0,0,0,0,1
+000778.png,000778.txt,photo_20261130_122211_519184.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000779.png,000779.txt,photo_20261130_122212_545004.jpg,3,reviewed,test,2,0,0,2,0,0,0
+000780.png,000780.txt,photo_20261130_122213_567746.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000784.png,000784.txt,photo_20261130_122217_645353.jpg,3,reviewed,test,1,1,0,0,0,0,0
+000786.png,000786.txt,photo_20261130_122219_686979.jpg,3,reviewed,no (left out as blurry),1,1,0,0,0,0,0
+000787.png,000787.txt,photo_20261130_122220_704248.jpg,3,reviewed,no (left out as blurry),1,1,0,0,0,0,0
+000788.png,000788.txt,photo_20261130_122221_721298.jpg,3,reviewed,no (left out as blurry),1,1,0,0,0,0,0
+000789.png,000789.txt,photo_20261130_122222_755061.jpg,3,reviewed,no (left out as blurry),3,0,1,0,0,0,2
+000790.png,000790.txt,photo_20261130_122223_773635.jpg,3,reviewed,no (left out as blurry),1,0,1,0,0,0,0
+000795.png,000795.txt,photo_20261130_122228_885349.jpg,3,reviewed,no (left out as blurry),1,1,0,0,0,0,0
+000796.png,000796.txt,photo_20261130_122229_912632.jpg,3,reviewed,no (left out as blurry),1,1,0,0,0,0,0
+000797.png,000797.txt,photo_20261130_122230_930787.jpg,3,reviewed,test,2,2,0,0,0,0,0
+000798.png,000798.txt,photo_20261130_122231_951583.jpg,3,reviewed,no (left out as blurry),2,2,0,0,0,0,0
+000799.png,000799.txt,photo_20261130_122232_969884.jpg,3,reviewed,no (left out as blurry),1,1,0,0,0,0,0
+000800.png,000800.txt,photo_20261130_122233_992551.jpg,3,reviewed,test,2,2,0,0,0,0,0
+000807.png,000807.txt,photo_20261130_122241_170687.jpg,3,reviewed,test,5,0,0,0,0,0,5
+000822.png,000822.txt,photo_20261130_122256_471058.jpg,3,reviewed,test,1,0,0,1,0,0,0
+000823.png,000823.txt,photo_20261130_122257_495986.jpg,3,reviewed,test,2,0,1,1,0,0,0
+000824.png,000824.txt,photo_20261130_122258_533157.jpg,3,reviewed,test,4,0,4,0,0,0,0
+000825.png,000825.txt,photo_20261130_122259_560117.jpg,3,reviewed,test,1,0,1,0,0,0,0
+000826.png,000826.txt,photo_20261130_122300_601219.jpg,3,reviewed,test,4,0,4,0,0,0,0
+000827.png,000827.txt,photo_20261130_122301_633779.jpg,3,reviewed,test,2,0,2,0,0,0,0

@@ -1,0 +1,12 @@
+# YOLO dataset description. Not split yet: all photos are in images/, all boxes in labels/.
+path: .
+train: images
+val: images
+nc: 6
+names:
+  0: Ridges
+  1: holes
+  2: symptoms
+  3: swellings
+  4: Stem breakage
+  5: egg
