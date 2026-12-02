@@ -1,0 +1,64 @@
+{
+  "model": "cwsb_v3.pt",
+  "version": 3,
+  "backbone": "convnext_tiny.fb_in22k_ft_in1k_384",
+  "img": 384,
+  "classes": [
+    "Healthy",
+    "Unhealthy",
+    "Not_relevant"
+  ],
+  "remove_bg": false,
+  "T_unhealthy": 0.5,
+  "rule": "Not_relevant if it has the highest probability; otherwise unhealthy score = p_unhealthy / (p_healthy + p_unhealthy), Unhealthy at or above T_unhealthy",
+  "best_epoch": 5,
+  "val_pr_auc": 0.9992808957036335,
+  "val_ap_unhealthy": 0.9985617914072671,
+  "val_ap_not_relevant": 1.0,
+  "seed": 42,
+  "results": {
+    "val": {
+      "table": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          4,
+          49,
+          0
+        ],
+        [
+          0,
+          0,
+          67
+        ]
+      ],
+      "correct": 118,
+      "photos": 122
+    },
+    "test": {
+      "table": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          4,
+          47,
+          0
+        ],
+        [
+          0,
+          1,
+          66
+        ]
+      ],
+      "correct": 121,
+      "photos": 126
+    }
+  },
+  "onnx_max_difference": 2.980232238769531e-07
+}

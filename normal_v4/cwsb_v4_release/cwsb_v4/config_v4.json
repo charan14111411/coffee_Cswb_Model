@@ -1,0 +1,162 @@
+{
+  "model": "cwsb_v4.pt",
+  "version": 4,
+  "backbone": "convnext_tiny.fb_in22k_ft_in1k_384",
+  "img": 384,
+  "classes": [
+    "Healthy",
+    "Unhealthy",
+    "Not_relevant"
+  ],
+  "remove_bg": false,
+  "T_unhealthy": 0.5,
+  "rule": "Not_relevant if it has the highest probability; otherwise unhealthy score = p_unhealthy / (p_healthy + p_unhealthy), Unhealthy at or above T_unhealthy",
+  "best_epoch": 3,
+  "val_pr_auc": 0.9997412319624257,
+  "val_ap_unhealthy": 0.9999247214694371,
+  "val_ap_not_relevant": 0.9995577424554142,
+  "seed": 42,
+  "results": {
+    "val": {
+      "table": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          158,
+          2
+        ],
+        [
+          0,
+          0,
+          67
+        ]
+      ],
+      "correct": 227,
+      "photos": 231,
+      "by_source": {
+        "v3": {
+          "table": [
+            [
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              49,
+              2
+            ],
+            [
+              0,
+              0,
+              67
+            ]
+          ],
+          "correct": 118,
+          "photos": 122
+        },
+        "camera_30nov": {
+          "table": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              109,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "correct": 109,
+          "photos": 109
+        }
+      }
+    },
+    "test": {
+      "table": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          3,
+          235,
+          0
+        ],
+        [
+          0,
+          0,
+          67
+        ]
+      ],
+      "correct": 310,
+      "photos": 313,
+      "by_source": {
+        "v3": {
+          "table": [
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              3,
+              48,
+              0
+            ],
+            [
+              0,
+              0,
+              67
+            ]
+          ],
+          "correct": 123,
+          "photos": 126
+        },
+        "camera_30nov": {
+          "table": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              187,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "correct": 187,
+          "photos": 187
+        }
+      }
+    }
+  },
+  "v3_on_camera_photos": {
+    "val": [
+      21,
+      109
+    ],
+    "test": [
+      48,
+      187
+    ]
+  },
+  "onnx_max_difference": 2.652406692504883e-06
+}

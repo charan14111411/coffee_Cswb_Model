@@ -51,3 +51,10 @@ Data_normal_cam_v2/
 false_positives/
 charan_version/dataset/
 charan_version/cwsb_v3/
+normal_v4/dataset/
+normal_v4/*.zip
+# Photos and large outputs of the normal-camera v3 and v4 work (not for git)
+camera_photos*/
+normal_v3/dataset/
+normal_v3/*.pdf
+normal_v4/cwsb_v4_release/cwsb_v4/*.pdf
