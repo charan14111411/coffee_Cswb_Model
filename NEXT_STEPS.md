@@ -64,7 +64,7 @@ Only after Priorities 1 and 2 have produced data.
 
 ---
 
-## Priority 4 — Phases 5 to 7 (productionisation)
+## Priority 4 — Phases 5 to 7 (productionis)
 
 - [ ] **Phase 5 — ONNX export.** Export the winning checkpoint to `cwsb_v1.onnx` with a
       4-decimal parity check against the PyTorch output. This is the file mobile integration
@@ -117,7 +117,7 @@ These are in `.gitignore` because of size. Total if you take everything: **~6.3 
 |---|---|---|
 | `test/` | 67 MB | 12 blind samples + `answer_key.csv` |
 | `test2/` | 54 MB | 144 images + `answer_key2.csv` — the "all types of images" set |
-| `test_new/` | 152 MB | 30 photos that exposed the framing failure. Worth having: it is the clearest demonstration of the open problem. |
+| `test_new/` | 152 MB | 30 photoations that exposed the framing failure. Worth having: it is the clearest demonstration of the open problem. |
 
 **Optional — ~94 MB**
 
