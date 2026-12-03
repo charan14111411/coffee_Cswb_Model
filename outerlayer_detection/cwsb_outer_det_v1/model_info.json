@@ -1,0 +1,71 @@
+{
+ "name": "cwsb_outer_det_v1",
+ "base_model": "yolo26n.pt",
+ "image_size": 640,
+ "classes": [
+  "Ridges",
+  "egg",
+  "holes",
+  "swellings",
+  "symptoms"
+ ],
+ "suggested_confidence": 0.25,
+ "test_results": {
+  "split": "test",
+  "mAP50": 0.3751,
+  "mAP50_95": 0.1592,
+  "precision": 0.5044,
+  "recall": 0.4972,
+  "per_class": {
+   "Ridges": 0.5735,
+   "egg": 0.2353,
+   "holes": 0.2794,
+   "swellings": 0.4587,
+   "symptoms": 0.3285
+  },
+  "count_at_conf": {
+   "conf": 0.25,
+   "per_class": {
+    "Ridges": {
+     "labelled": 12,
+     "found": 6,
+     "boxes_drawn": 12,
+     "boxes_right": 6
+    },
+    "egg": {
+     "labelled": 19,
+     "found": 10,
+     "boxes_drawn": 22,
+     "boxes_right": 10
+    },
+    "holes": {
+     "labelled": 40,
+     "found": 13,
+     "boxes_drawn": 15,
+     "boxes_right": 13
+    },
+    "swellings": {
+     "labelled": 5,
+     "found": 4,
+     "boxes_drawn": 5,
+     "boxes_right": 5
+    },
+    "symptoms": {
+     "labelled": 17,
+     "found": 8,
+     "boxes_drawn": 14,
+     "boxes_right": 10
+    }
+   },
+   "signs_found": 0.4409,
+   "boxes_right": 0.6471
+  }
+ },
+ "onnx_check": {
+  "images": 24,
+  "same": 24,
+  "max_conf_diff": 0.00332
+ },
+ "dataset": "Roboflow varsapradaya/outerlayer_detection_model version 1 (random split with near-copy photos)",
+ "license_note": "Ultralytics YOLO is AGPL-3.0; check before selling a device"
+}
